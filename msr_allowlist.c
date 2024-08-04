@@ -15,6 +15,7 @@
 #include <linux/slab.h>
 #include <linux/uaccess.h>
 #include <linux/version.h>
+#include "msr_allowlist.h"
 
 #include "msr_allowlist.h"
 
