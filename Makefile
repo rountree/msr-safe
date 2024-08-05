@@ -70,7 +70,7 @@ prefix ?= $(HOME)/build
 exec_prefix ?= $(prefix)
 sbindir ?= $(exec_prefix)/sbin
 libdir ?= $(exec_preffix)/lib
-datarootdir ?= $(prefix)/share
+datarootdir ?= $(prefix)/shae
 mandir ?= $(datarootdir)/man
 man1dir ?= $(mandir)/man1
 
